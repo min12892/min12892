@@ -1,16 +1,38 @@
-## Hi there 👋
+# 你好，我是 Tang 👋
 
-<!--
-**min12892/min12892** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+一名正在学习用数据理解材料的工科生。
 
-Here are some ideas to get you started:
+我的专业方向是金属材料工程，研究兴趣是 **铜合金 + 机器学习**。  
+我希望把实验室里真实、甚至有点“不听话”的数据，变成能解释问题、也能指导工艺优化的模型。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 我在研究什么
+
+- **Cu-Ni-Si 铜合金**：热处理、析出行为，以及硬度与导电性能之间的平衡
+- **材料数据科学**：实验噪声会怎样影响机器学习模型的判断
+- **工艺—组织—性能关系**：从数据里找到能落回实验的解释
+
+## 🧪 当前课题
+
+> **铜镍硅合金热处理数据噪声对机器学习建模的影响**
+
+我正在尝试分清三件事：测量误差、系统偏差，以及真实的组织差异。  
+因为有些“噪声”其实不是噪声，它可能正是材料在告诉我们发生了什么。
+
+## 🛠️ 正在学习
+
+`Python` · `pandas` · `NumPy` · `matplotlib` · `scikit-learn` · `Git`
+
+目前在练习一条完整的数据处理流程：
+
+**整理实验数据 → 探索分析 → 画图 → 建模 → 验证模型是否可靠**
+
+## 🌱 接下来想做的事
+
+- [ ] 把 Cu-Ni-Si 硬度数据整理成可复现的分析笔记
+- [ ] 做一组不同噪声类型与强度下的模型鲁棒性实验
+- [ ] 写几个真正能帮实验室省时间的小工具
+
+---
+
+这里会慢慢记录我的实验、代码和学习过程。  
+不追求一开始就很厉害，先做到每一步都真实、可复现、能解释。
